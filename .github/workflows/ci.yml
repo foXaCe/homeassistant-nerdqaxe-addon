@@ -76,6 +76,7 @@ jobs:
             pytest-asyncio \
             pytest-cov \
             pytest-homeassistant-custom-component \
+            "habluetooth<10" \
             aiohttp
 
       - name: Run tests with coverage
