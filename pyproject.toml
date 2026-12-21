@@ -26,6 +26,7 @@ dev = [
     "pytest-asyncio",
     "pytest-cov",
     "pytest-homeassistant-custom-component",
+    "habluetooth<10",  # 10.x drops recover_adapter, still patched by the test plugin
     "ruff",
     "mypy",
     "pre-commit",
